@@ -1,0 +1,42 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: none;
+  padding: 20px;
+  width: 50px;
+  position: fixed;
+  top: 25%;
+}
+
+.sidebar a {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #495057;
+  text-decoration: none;
+}
+
+.sidebar ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.side-bar-link {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.2s ease;
+}
+
+.sidebar a:visited {
+  color: #6c757d;
+}
+
+@media (max-width: 768px) {
+  .sidebar{
+    display: none;
+  }
+}

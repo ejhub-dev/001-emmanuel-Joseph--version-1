@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/side-bar.css">
+  <link rel="stylesheet" href="styles/main-content.css">
+  <link rel="stylesheet" href="styles/general.css">
+  <link rel="stylesheet" href="styles/projects.css">
+  <link rel="stylesheet" href="/styles/contact.css">
+  <link rel="stylesheet" href="/styles/resume.css">
+  <link rel="stylesheet" href="styles/footer.css">
+  <link rel="icon" href="images/pfp.png">
+  <title>Emmanuel Joseph Portfolio</title>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <a href="#home" class="logo">
+      <img src="images/ph.jpg" alt="Logo">
+      <h1>EJ<span>hub</span></h1>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" hidden>
+    <label for="menu-toggle" class="menu-style">
+      <span class="menu-icon">menu</span> 
+    </label>
+    <nav class="nav">
+      <ul class="nav-links">
+        <!-- <div class="logo-nav">
+          <img src="images/ph.jpg" alt="Logo">
+          <h1>EJ<span>hub</span></h1>
+        </div> -->
+        <a href="#home" onclick="document.getElementById('menu-toggle').checked = false">Home</a>
+        <a href="#about" onclick="document.getElementById('menu-toggle').checked = false">About</a>
+        <a href="#projects" onclick="document.getElementById('menu-toggle').checked = false">Projects</a>
+        <a class="btn-resume" onclick="document.getElementById('menu-toggle').checked = false">Resume</a>
+        <a href="#contact" onclick="document.getElementById('menu-toggle').checked = false">Contact</a>
+        <aside class="sidebar-nav">
+          <ul>
+            <a href="https://www.linkedin.com/in/dev-emmanueljoseph"><img class="side-bar-link" src="images/linkedin.png" alt=""></a>
+            <a href="https://x.com/II_devguy"><img class="side-bar-link" src="images/x.png" alt=""></a>
+            <a href="https://github.com/ejhub-dev"><img class="side-bar-link" src="images/github.png" alt=""></a>
+          </ul>
+        </aside>
+      </ul>
+    </nav>
+   </header>
+  <!-- Side bar -->
+  <aside class="sidebar">
+    <ul>
+      <a href="https://www.linkedin.com/in/dev-emmanueljoseph"><img class="side-bar-link" src="images/linkedin.png" alt=""></a>
+      <a href="https://x.com/II_devguy"><img class="side-bar-link" src="images/x.png" alt=""></a>
+      <a href="https://github.com/ejhub-dev"><img class="side-bar-link" src="images/github.png" alt=""></a>
+    </ul>
+  </aside>
+  <!-- Main content -->
+  <main class="main-content js-main-resume">
+    <sectio id="home" class="section section1">
+      <div class="section1-content">
+        <div class="intro">
+          <div class="intro-text">
+            <h2>Emmanuel <span>Joseph</span></h2>
+            <p class="intro-heading">Frontend Developer</p>
+            <a class="project-btn-link" href="#projects">
+              <button type="button" class="project-button">
+              PROJECTS
+              </button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section section1">
+      <h3>About</h3>
+      <div class="about-section">
+        <p class="about-text">I'm a web developer who absolutely loves turning complex challenges into clean, elegant web applications. My favorite part of    the job is the process of building something from the ground up and seeing it come to life, pixel by pixel. <br> <br>
+
+          What I work with most: <br>
+
+          • React, Next.js, TypeScript, Tailwind CSS on the Frontend and Node.js on the Backend (when needed) <br>
+
+          • Always focused on performance, SEO, and accessibility <br> <br>
+
+
+          Over time I’ve: <br>
+
+          • Built smooth, responsive frontends that scale well <br>
+
+          • Experimented with dashboards, landing pages, and small web apps <br>
+
+          • Explored web3 integrations like wallet connect & live data feeds <br> <br>
+
+          I believe that great code is more than just functional; it’s also easy to read and a joy to maintain. I'm excited by collaboration and am always learning new things from the people I work with. <br>
+
+          If you're building something cool or just want to chat about web development, I’d love to connect! Feel free to send me a message here or reach out via email at <a class="email-link" href="gmail.com">dev.emmanueljoseph@gmail.com</a>.
+        </p>
+        <div class="about-image">
+          <img class="profile-image" src="images/ph.jpg" alt="Emmanuels image">
+          <p class="tagline">"For the love of code"</p>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section">
+      <h3>Projects</h3>
+      <nav class="project-list">
+        <ul class="project-list-items">
+          <li>JavaScript</li>
+          <li>React.js</li>
+          <li>Wordpress</li>
+        </ul>
+      </nav>
+      <div class="javascript-project">
+        <a>
+          <img src="images/ej-port.png" alt="">
+          <p>Emmanuel Joseph Portfolio Site <br> with HTML CSS & JavaScript</p>
+        </a>
+        <a>
+          <img src="images/checkin-system.png" alt="">
+          <p>Employee CheckIn System with JavaScript</p>
+        </a>
+      </div>
+      <div class="react-project">
+        <div></div>
+        <div></div>
+      </div>
+      <div class="Wordpress-project">
+        <div></div>
+        <div></div>
+      </div>
+    </section>
+    <section id="contact" class="section">
+      <h3>Talk to Me</h3>
+      <div class="contact-sec">
+      <form class="contact-form" action="submit">
+        <!-- <label for="email">Send a Message</label> -->
+        <input type="email" class="email" placeholder="Email">
+        <!-- <label for="">Subject</label> -->
+        <input type="subject" class="subject" placeholder="Subject">
+        <!-- <label for="">Message</label> -->
+        <textarea class="text-area" name="message" placeholder="Message" rows="4" cols="150"></textarea>
+        <button type="button" class="contact-button js-contact-button">SEND</button>
+      </form>
+      <div class="address">
+        <div class="stay-in-touch"></div>
+        <p>Phone: +234-703-241-1695</p>
+        <p>Address: Amechi Rd, Gariki, Enugu 400108, Enugu</p>
+      </div>
+      </div>
+    </section>
+    <div class="cv-resume" style="display: none;">
+      <div class="section-1">
+        <h1>Emmanuel Joseph</h1>
+        <p>+234-703-241-1695 • dev.emmanuejoseph@gmail.com • Portfolio: ejhub.dev • @github</p>
+        <p>Amechi Rd, Gariki, Enugu 400108, Enugu</p>
+      </div>
+      <div class="section2">
+        <h3>FRONTEND DEVELOPER</h3>
+        <p>
+          Frontend Developer with hands-on experience building responsive, user-friendly websites and Web3
+          community platforms. Skilled in React, JavaScript, and modern frontend tools. Strong problem-solving and
+          communication abilities, with a proven ability to blend technical expertise and community growth strategies
+          to deliver impactful digital products.
+        </p>
+      </div>
+      <div class="section3">
+        <h3>KEY COMPETENCIES</h3>
+        <div>
+          <p>
+            Languages & Frameworks: HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS
+          </p>
+          <p>
+            Tools & Platforms: Git, GitHub, VS Code, SEO basics
+          </p>
+          <p>
+            Other Skills: Responsive design, API integration, UI optimization, Community Management
+          </p>
+        </div>
+      </div>
+      <div class="section4">
+        <h3 class="sec-head">PROFESSIONAL EXPERIENCE</h3>
+        <div>
+          <h3 class="sec"><span> Hot-Sui website development</span> <span>Jun 2025</span></h3>
+          <h3>Web Development</h3>
+          <p>
+            Designed and developed a responsive website for Hot-Sui using React & Tailwind CSS. <br> Implemented SEO best practices to boost visibility. <br> Created and managed all technical & marketing copy for authenticity.
+          </p>
+        </div>
+        <div>
+          <h3 class="sec"><span>Rise Of Trash</span> <span>Jan 2025</span></h3>
+          <h3>Web Development</h3>
+          <p>
+            Built website with HTML, CSS, JavaScript from provided designs. <br> Made site mobile responsive and SEO-friendly. <br> Enhanced accessibility for wider audience reach.
+          </p>
+        </div>
+        <div>
+          <h3 class="sec"><span>Rich CTO</span> <span>July 2024 - Aug 2025</span></h3>
+          <h3>Community Mod & Raid Leader</h3>
+          <p>
+            Managed online community engagement, ensuring safety and scam prevention. <br> Led growth tactics to increase project visibility on X (Twitter). <br> Boosted community-driven engagement rates and algorithm reach.
+          </p>
+        </div>
+      </div>
+      <div class="section5">
+        <div class="sec-left">
+          <h3>EDUCATION & CERTIFICATIONS</h3>
+          <div>
+            <h3>Bachelor of Computer Science</h3>
+            <p>Majors: Analytics and Problem-solving <br> IMT Enugu (Affiliate of UNN)</p>
+          </div>
+          <div>
+            <h3>Graduate Software Engineer Certification</h3>
+            <p>ALX Africa</p>
+          </div>
+          <div>
+            <h3>Technical Writing Course</h3>
+            <p>Skillshare</p>
+          </div>
+        </div>
+        <div class="sec-right">
+          <h3>EXTRACURRICULAR ACTIVITIES</h3>
+          <div>
+            <h3>Enugu Campus Hackathon</h3>
+            <p>Institute of Management and Technology (IMT)</p>
+          </div>
+          <div>
+            <h3>Community Volunteer</h3>
+            <p>Student Tech Leader</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-c">
+    <p class="footer-copyright">&copy; 2025 ejhub. All rights reserved.
+    <span class="footer-credit">Designed and Developed by <a class="footer-link" href="#home">Emmanuel Joseph</a></span></p>
+    </footer>
+
+    <script src="scripts/001-emmanuel-joseph.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+* {
+  font-family: roboto flex, sans-serif;
+}
+
+.main-content {
+  margin-left: 70px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.section1-content {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.intro {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.intro-text {
+  text-align: center;
+}
+
+.intro-text h2 {
+  /* font-family: Protest Guerrilla, sans-serif; */
+  font-weight: 400;
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+h2 span {
+  color: #eb1d7d;
+  font-weight: 700;
+  font-size: 40px;
+}
+
+.intro-heading {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.project-button, .contact-button {
+  padding: 10px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+  background: #eb1d7d;
+  transition: 0.15s ease;
+}
+
+.project-btn-link {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+}
+
+.contact-button:hover, .project-button:hover, a:hover {
+  background-color: #d481a8;
+  color: white;
+}
+
+.profile-image {
+  height: 250px;
+  border-radius: 0%;
+}
+
+.about-section {
+  display: flex;
+  padding: 10px;
+}
+
+.about-text {
+  width: 45vw;
+  font-size: 14px;
+}
+
+.email-link {
+  color: #eb1d7d
+}
+
+.about-image {
+  width: 45vw; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tagline {
+  margin: 10px;
+}
+
+@media (max-width: 768px) {
+  .section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+  }
+
+  /* .intro-text p {
+    width: 360px;
+  } */
+
+  /* .section1-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100dvh;
+  } */
+
+  .main-content {
+    margin-left: 0;
+    padding: 10px;display: flex;
+    align-items: center;
+  }
+
+  .intro {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .section1 {
+    width: 90dvw;
+  }
+  .about-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-text {
+    width: 85dvw;
+    text-align: center;
+    line-height: 1.5;
+    order: 2;
+  }
+
+  .footer {
+    background-color: #f4e7ed;
+    border: solid 1px #f4e7ed;
+  }
+}

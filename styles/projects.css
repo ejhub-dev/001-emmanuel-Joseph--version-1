@@ -1,0 +1,61 @@
+.project-list-items {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 0;
+  cursor: pointer
+}
+
+.project-list-items li {
+  padding: 10px;
+  font-size: 14px;
+}
+
+.project-list-items li:hover {
+  box-shadow: 0px 2px 0px 0px #eb1d7d;
+  color: #eb1d7d;
+}
+
+.project-list-items li:active {
+  box-shadow: 0px 2px 0px 0px #eb1d7d;
+}
+
+.javascript-project {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  /* width: 90vw; */
+  margin-bottom: 10px;
+}
+
+.javascript-project a {
+  margin-bottom: 25px;
+  text-align: center;
+   /* decoration: none; */
+   cursor: pointer;
+}
+
+.javascript-project a:hover {
+  background-color: transparent;
+  text-decoration: none;
+  color: #eb1d7d;
+}
+
+.javascript-project img {
+  width: 400px;
+}
+
+.javascript-project p {
+  font-size: 14px;
+  /* text-align: center; */
+}
+
+@media (max-width: 768px) {
+
+.javascript-project {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+}

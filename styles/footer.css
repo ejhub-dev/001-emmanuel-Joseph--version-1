@@ -1,0 +1,19 @@
+.footer-c {
+  line-height: 0;
+  padding: 10px;
+  font-size: 10px;
+  text-align: center;
+  position: relative;
+  bottom: 0;
+  border-top: solid 1px #eb1d7d;
+}
+
+.footer-copyright, .footer-credit {
+  font-size: 11px;
+  margin: 0px;
+}
+
+.footer-link {
+  color: #eb1d7d;
+  text-decoration: none;
+}

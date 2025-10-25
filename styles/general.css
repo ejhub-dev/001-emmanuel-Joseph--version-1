@@ -1,0 +1,44 @@
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes bg {
+  0% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  10% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  20% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  30% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  40% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  50% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  60% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  70% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  80% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  90% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  100% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+}
+body {
+  animation: bg 60s infinite;
+  margin: 0;
+  padding: 0;
+}
