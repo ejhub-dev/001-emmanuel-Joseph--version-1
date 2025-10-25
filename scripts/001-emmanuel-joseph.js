@@ -92,3 +92,33 @@
 // `;
 
 
+
+// Contact form: open user's default email client with prefilled subject and body
+document.addEventListener('DOMContentLoaded', () => {
+	const sendBtn = document.querySelector('.js-contact-button');
+	const emailInput = document.getElementById('contact-email');
+	const subjectInput = document.getElementById('contact-subject');
+	const messageInput = document.getElementById('contact-message');
+
+	if (!sendBtn) return;
+
+	sendBtn.addEventListener('click', () => {
+		const ownerEmail = 'dev.emmanueljoseph@gmail.com';
+		const visitor = emailInput ? emailInput.value.trim() : '';
+		const subject = subjectInput && subjectInput.value.trim() ? subjectInput.value.trim() : 'Project enquiries';
+		const message = messageInput && messageInput.value.trim() ? messageInput.value.trim() : 'Tell me about your project.';
+
+		// Build a friendly body that includes the visitor email (if provided)
+		let body = message;
+		body += '\n\n';
+		if (visitor) body += `From: ${visitor}\n`;
+		body += '\n--\nThis message was prepared from the portfolio contact form.';
+
+		const mailto = `mailto:${ownerEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+		// Open the user's email client
+		window.location.href = mailto;
+	});
+});
+
+

@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="/styles/contact.css">
   <link rel="stylesheet" href="/styles/resume.css">
   <link rel="stylesheet" href="styles/footer.css">
-  <link rel="icon" href="images/pfp.png">
+  <link rel="icon" href="images/ph.jpg" type="image/x-icon">
   <title>Emmanuel Joseph Portfolio</title>
 </head>
 <body>
@@ -141,13 +141,13 @@
     <section id="contact" class="section">
       <h3>Talk to Me</h3>
       <div class="contact-sec">
-      <form class="contact-form" action="submit">
-        <!-- <label for="email">Send a Message</label> -->
-        <input type="email" class="email" placeholder="Email">
-        <!-- <label for="">Subject</label> -->
-        <input type="subject" class="subject" placeholder="Subject">
-        <!-- <label for="">Message</label> -->
-        <textarea class="text-area" name="message" placeholder="Message" rows="4" cols="150"></textarea>
+      <form id="contact-form" class="contact-form" action="#" aria-label="Contact form">
+        <label for="contact-email">Email</label>
+        <input type="email" id="contact-email" name="visitorEmail" class="email" placeholder="your@email.com" aria-label="Your email">
+        <label for="contact-subject">Subject</label>
+        <input type="text" id="contact-subject" name="subject" class="subject" placeholder="Project enquiries" aria-label="Subject" value="Project enquiries">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" class="text-area" name="message" placeholder="Tell me about your project..." rows="4" cols="150" aria-label="Message">Tell me about your project.</textarea>
         <button type="button" class="contact-button js-contact-button">SEND</button>
       </form>
       <div class="address">
@@ -157,7 +157,7 @@
       </div>
       </div>
     </section>
-    <div class="cv-resume" style="display: none;">
+    <!-- <div class="cv-resume" style="display: none;">
       <div class="section-1">
         <h1>Emmanuel Joseph</h1>
         <p>+234-703-241-1695 • dev.emmanuejoseph@gmail.com • Portfolio: ejhub.dev • @github</p>
@@ -238,7 +238,7 @@
           </div>
         </div>
       </div>
-    </div>
+    </div> -->
   </main>
 
   <!-- Footer -->
